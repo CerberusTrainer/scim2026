@@ -1,0 +1,16 @@
+{
+  "name": "okta-scim-basic-auth-server",
+  "version": "1.0.0",
+  "description": "Standard compliant SCIM 2.0 User Provisioning Sandbox Engine with Basic Authentication",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
